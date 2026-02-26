@@ -1,0 +1,7 @@
+{
+  "name": "MKULIMA",
+  "description": "Empowering Kenya's farmers with AI-driven crop diagnosis, real-time market prices, and expert agricultural advice.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
